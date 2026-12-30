@@ -51,31 +51,17 @@
 
 ## 3. Repository Architecture
 
-```mermaid
-flowchart TD
-    ROOT["LEET_CODE (75 C++ Solutions)"]
-    ROOT --> CODES["CODES/"]
-    CODES --> EASY["Easy/ (50 Files)
-Arrays · Strings · Hashing · Linked Lists · Math"]
-    CODES --> MED["Medium/ (24 Files)
-Two Pointers · Sliding Window · Binary Search · Backtracking"]
-    CODES --> HARD["Hard/ (1 File)
-4. Median of Two Sorted Arrays"]
-```
+<p align="center">
+  <img src="./assets/system_architecture.svg" alt="LEET_CODE Repository Architecture" width="100%" />
+</p>
 
 ---
 
 ## 4. Algorithmic Pattern Workflow
 
-```mermaid
-flowchart LR
-    P["Read Constraints"] --> TIdentify Pattern
-    T -->|"Sorted / Monotonic"| BS["Binary Search O(log n)"]
-    T -->|"Subarray / Window"| SW["Sliding Window / Two Pointers O(n)"]
-    T -->|"Lookup / Duplicate"| HM["Hash Map / Set O(n)"]
-    T -->|"Grid / Combinations"| BT["DFS / Backtracking"]
-    BS & SW & HM & BT --> V["Verify Edge Cases & Complexity"]
-```
+<p align="center">
+  <img src="./assets/pattern_flow.svg" alt="LEET_CODE Algorithmic Pattern Decision Flow" width="100%" />
+</p>
 
 ---
 
