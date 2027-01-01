@@ -22,11 +22,11 @@
   <circle cx="78" cy="58" r="5" fill="#34d399">
     <animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/>
   </circle>
-  <text x="92" y="62" class="c" font-size="11.5" fill="#cbd5e1">C++ DSA • 100% ACCEPTED</text>
+  <text x="92" y="62" class="c" font-size="11.5" fill="#cbd5e1">C++ DSA • AUTO-UPDATED</text>
 
   <text x="60" y="130" class="t" font-size="56" font-weight="800" fill="url(#tg)" letter-spacing="1.5">LEET_CODE</text>
   <text x="60" y="170" class="t" font-size="20" fill="#e2e8f0" font-weight="500">75 Accepted C++ Solutions — organized by difficulty &amp; topic</text>
-  <text x="60" y="200" class="t" font-size="14.5" fill="#94a3b8">Clean metadata headers • Direct LeetCode links • Ready for interview revision</text>
+  <text x="60" y="200" class="t" font-size="14.5" fill="#94a3b8">Clean metadata headers • Direct LeetCode links • Auto-synced via GitHub Actions</text>
 
   <g transform="translate(60, 236)">
     <rect width="166" height="46" rx="10" fill="#0d261f" stroke="#34d399" stroke-width="1.3"/>
@@ -42,19 +42,15 @@
     <text x="380" y="37" class="c" font-size="10.5" fill="#fca5a5">1.3% of repo</text>
   </g>
 
-  <!-- Animated Donut Ring Chart on Right (r=92, circumference ~578) -->
   <g transform="translate(970, 160)">
     <circle cx="0" cy="0" r="92" fill="none" stroke="#21262d" stroke-width="18"/>
-    <!-- Easy 66.7% => 385.4 / 578 -->
-    <circle cx="0" cy="0" r="92" fill="none" stroke="#34d399" stroke-width="18" stroke-dasharray="385 578" transform="rotate(-90)">
-      <animate attributeName="stroke-dasharray" from="0 578" to="385 578" dur="1.2s" fill="freeze"/>
+    <circle cx="0" cy="0" r="92" fill="none" stroke="#34d399" stroke-width="18" stroke-dasharray="385.4 578.1" transform="rotate(-90)">
+      <animate attributeName="stroke-dasharray" from="0 578.1" to="385.4 578.1" dur="1.2s" fill="freeze"/>
     </circle>
-    <!-- Medium 32.0% => 185 / 578 -->
-    <circle cx="0" cy="0" r="92" fill="none" stroke="#fbbf24" stroke-width="18" stroke-dasharray="185 578" stroke-dashoffset="-385" transform="rotate(-90)">
-      <animate attributeName="stroke-dasharray" from="0 578" to="185 578" dur="1.2s" begin="0.3s" fill="freeze"/>
+    <circle cx="0" cy="0" r="92" fill="none" stroke="#fbbf24" stroke-width="18" stroke-dasharray="185.0 578.1" stroke-dashoffset="-385.4" transform="rotate(-90)">
+      <animate attributeName="stroke-dasharray" from="0 578.1" to="185.0 578.1" dur="1.2s" begin="0.3s" fill="freeze"/>
     </circle>
-    <!-- Hard 1.3% => 8 / 578 -->
-    <circle cx="0" cy="0" r="92" fill="none" stroke="#f87171" stroke-width="18" stroke-dasharray="8 578" stroke-dashoffset="-570" transform="rotate(-90)"/>
+    <circle cx="0" cy="0" r="92" fill="none" stroke="#f87171" stroke-width="18" stroke-dasharray="8.0 578.1" stroke-dashoffset="-570.3" transform="rotate(-90)"/>
     <text x="0" y="-4" text-anchor="middle" class="t" font-size="44" font-weight="800" fill="#f8fafc">75</text>
     <text x="0" y="22" text-anchor="middle" class="c" font-size="12" fill="#94a3b8">SOLVED (C++)</text>
   </g>

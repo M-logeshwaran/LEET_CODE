@@ -1,0 +1,40 @@
+name: Update READMEs & Charts
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "CODES/**/*.cpp"
+      - "scripts/update_readme.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-docs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Regenerate READMEs and animated SVG charts
+        run: python3 scripts/update_readme.py
+
+      - name: Commit updated READMEs & SVGs if changed
+        run: |
+          if git diff --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md CODES/README.md CODES/Easy/README.md CODES/Medium/README.md CODES/Hard/README.md assets/lc_hero.svg assets/lc_difficulty_split.svg assets/lc_topics_chart.svg
+          git commit -m "docs: auto-update READMEs and SVG charts [skip ci]"
+          git push
