@@ -1,4 +1,4 @@
-// LeetCode 909. Stone Game
+// LeetCode 877. Stone Game
 // Difficulty: Medium
 // Tags: Array, Math, Dynamic Programming, Minimax, Game Theory, Zero-Sum Game
 // Status: Accepted

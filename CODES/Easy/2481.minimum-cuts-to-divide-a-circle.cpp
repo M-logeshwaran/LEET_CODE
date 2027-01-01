@@ -1,4 +1,4 @@
-// LeetCode 2575. Minimum Cuts to Divide a Circle
+// LeetCode 2481. Minimum Cuts to Divide a Circle
 // Difficulty: Easy
 // Tags: Math, Geometry
 // Status: Accepted

@@ -1,4 +1,4 @@
-// LeetCode 1421. Find Numbers with Even Number of Digits
+// LeetCode 1295. Find Numbers with Even Number of Digits
 // Difficulty: Easy
 // Tags: Array, Math
 // Status: Accepted

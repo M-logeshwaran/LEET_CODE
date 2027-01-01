@@ -1,4 +1,4 @@
-// LeetCode 1019. Squares of a Sorted Array
+// LeetCode 977. Squares of a Sorted Array
 // Difficulty: Easy
 // Tags: Array, Two Pointers, Sorting
 // Status: Accepted

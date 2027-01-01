@@ -1,4 +1,4 @@
-// LeetCode 908. Middle of the Linked List
+// LeetCode 876. Middle of the Linked List
 // Difficulty: Easy
 // Tags: Linked List, Two Pointers
 // Status: Accepted

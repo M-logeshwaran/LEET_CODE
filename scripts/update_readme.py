@@ -72,6 +72,10 @@ def pct(part: int, total: int) -> float:
     return (part / total * 100.0) if total else 0.0
 
 
+def plural(n: int, word: str, plural_word: str | None = None) -> str:
+    return f"{n} {word}" if n == 1 else f"{n} {plural_word or word + 's'}"
+
+
 def build_hero_svg(easy: int, med: int, hard: int) -> str:
     total = easy + med + hard
     circ = 2 * math.pi * 92  # ~578.05
@@ -155,7 +159,7 @@ def build_split_svg(easy: int, med: int, hard: int) -> str:
     <rect width="340" height="138" rx="12" fill="#0d261f" stroke="#34d399" stroke-width="1.5"/>
     <text x="20" y="34" class="c" font-size="12" fill="#6ee7b7" font-weight="700">CODES/Easy/</text>
     <text x="20" y="76" class="t" font-size="40" font-weight="800" fill="#d1fae5">{easy}</text>
-    <text x="98" y="72" class="t" font-size="15" fill="#6ee7b7">solutions ({pct(easy, total):.1f}%)</text>
+    <text x="98" y="72" class="t" font-size="15" fill="#6ee7b7">{"solution" if easy == 1 else "solutions"} ({pct(easy, total):.1f}%)</text>
     <text x="20" y="106" class="c" font-size="10.5" fill="#a7f3d0">Arrays • Strings • Math • Lists</text>
     <text x="20" y="122" class="c" font-size="10.5" fill="#6ee7b7">Warmups &amp; core patterns</text>
   </g>
@@ -164,7 +168,7 @@ def build_split_svg(easy: int, med: int, hard: int) -> str:
     <rect width="340" height="138" rx="12" fill="#261f0b" stroke="#fbbf24" stroke-width="1.5"/>
     <text x="20" y="34" class="c" font-size="12" fill="#fde68a" font-weight="700">CODES/Medium/</text>
     <text x="20" y="76" class="t" font-size="40" font-weight="800" fill="#fef3c7">{med}</text>
-    <text x="98" y="72" class="t" font-size="15" fill="#fde68a">solutions ({pct(med, total):.1f}%)</text>
+    <text x="98" y="72" class="t" font-size="15" fill="#fde68a">{"solution" if med == 1 else "solutions"} ({pct(med, total):.1f}%)</text>
     <text x="20" y="106" class="c" font-size="10.5" fill="#fef08a">Sliding Window • Binary Search</text>
     <text x="20" y="122" class="c" font-size="10.5" fill="#fde68a">Backtracking • Matrix • DP</text>
   </g>
@@ -173,7 +177,7 @@ def build_split_svg(easy: int, med: int, hard: int) -> str:
     <rect width="340" height="138" rx="12" fill="#2a1316" stroke="#f87171" stroke-width="1.5"/>
     <text x="20" y="34" class="c" font-size="12" fill="#fca5a5" font-weight="700">CODES/Hard/</text>
     <text x="20" y="76" class="t" font-size="40" font-weight="800" fill="#fee2e2">{hard}</text>
-    <text x="74" y="72" class="t" font-size="15" fill="#fca5a5">solutions ({pct(hard, total):.1f}%)</text>
+    <text x="74" y="72" class="t" font-size="15" fill="#fca5a5">{"solution" if hard == 1 else "solutions"} ({pct(hard, total):.1f}%)</text>
     <text x="20" y="106" class="c" font-size="10.5" fill="#fecaca">Advanced Search &amp; Optimization</text>
     <text x="20" y="122" class="c" font-size="10.5" fill="#fca5a5">Auto-updated on push</text>
   </g>
@@ -252,22 +256,21 @@ def main() -> None:
 
     # Update folder READMEs
     (CODES_DIR / "Easy" / "README.md").write_text(
-        f"# 🟢 `CODES/Easy/` — {easy} Easy C++ Solutions\n\n"
+        f"# 🟢 `CODES/Easy/` — {plural(easy, 'Easy C++ Solution')}\n\n"
         "> **Navigation:** [← Repository Root](../../README.md) • [← `CODES/`](../README.md) • [Medium](../Medium/README.md) • [Hard](../Hard/README.md)\n\n"
         f"**Top tags in Easy:** {', '.join(f'{t} ({c})' for t, c in Counter(t for p in by_folder['Easy'] for t in p['tags']).most_common(8)) or '—'}\n\n"
         f"{make_table(by_folder['Easy'])}\n",
         encoding="utf-8",
     )
     (CODES_DIR / "Medium" / "README.md").write_text(
-        f"# 🟡 `CODES/Medium/` — {med} Medium C++ Solutions\n\n"
+        f"# 🟡 `CODES/Medium/` — {plural(med, 'Medium C++ Solution')}\n\n"
         "> **Navigation:** [← Repository Root](../../README.md) • [← `CODES/`](../README.md) • [Easy](../Easy/README.md) • [Hard](../Hard/README.md)\n\n"
         f"**Top tags in Medium:** {', '.join(f'{t} ({c})' for t, c in Counter(t for p in by_folder['Medium'] for t in p['tags']).most_common(8)) or '—'}\n\n"
         f"{make_table(by_folder['Medium'])}\n",
         encoding="utf-8",
     )
-    hard_label = "Solution" if hard == 1 else "Solutions"
     (CODES_DIR / "Hard" / "README.md").write_text(
-        f"# 🔴 `CODES/Hard/` — {hard} Hard C++ {hard_label}\n\n"
+        f"# 🔴 `CODES/Hard/` — {plural(hard, 'Hard C++ Solution')}\n\n"
         "> **Navigation:** [← Repository Root](../../README.md) • [← `CODES/`](../README.md) • [Easy](../Easy/README.md) • [Medium](../Medium/README.md)\n\n"
         f"{make_table(by_folder['Hard'])}\n",
         encoding="utf-8",
@@ -309,9 +312,9 @@ def main() -> None:
 A structured archive of **{total} accepted LeetCode solutions in C++**. Drop any new `.cpp` file into `CODES/Easy/`, `CODES/Medium/`, or `CODES/Hard/` and push to `main` — GitHub Actions automatically updates every README table, count, badge, and animated SVG chart!
 
 ## Which folder do I need?
-- I want **fundamentals & quick warmups** (`{easy}` problems) → [open `CODES/Easy/`](./CODES/Easy/README.md)
-- I want **interview-level patterns** (`{med}` problems) → [open `CODES/Medium/`](./CODES/Medium/README.md)
-- I want **Hard challenges** (`{hard}` problems) → [open `CODES/Hard/`](./CODES/Hard/README.md)
+- I want **fundamentals & quick warmups** (`{plural(easy, 'problem')}`) → [open `CODES/Easy/`](./CODES/Easy/README.md)
+- I want **interview-level patterns** (`{plural(med, 'problem')}`) → [open `CODES/Medium/`](./CODES/Medium/README.md)
+- I want **Hard challenges** (`{plural(hard, 'problem')}`) → [open `CODES/Hard/`](./CODES/Hard/README.md)
 - I want to **browse all difficulty folders together** → [open `CODES/`](./CODES/README.md)
 
 ---
@@ -379,13 +382,15 @@ LEET_CODE/
 │   ├── lc_difficulty_split.svg
 │   ├── lc_topics_chart.svg
 │   └── lc_study_flow.svg
-└── CODES/                                 ← All {total} C++ solutions ([README](./CODES/README.md))
-    ├── Easy/                              ← {easy} solutions ([README](./CODES/Easy/README.md))
-    ├── Medium/                            ← {med} solutions ([README](./CODES/Medium/README.md))
-    └── Hard/                              ← {hard} solutions ([README](./CODES/Hard/README.md))
+└── CODES/                                 ← All {plural(total, 'C++ solution')} ([README](./CODES/README.md))
+    ├── Easy/                              ← {plural(easy, 'solution')} ([README](./CODES/Easy/README.md))
+    ├── Medium/                            ← {plural(med, 'solution')} ([README](./CODES/Medium/README.md))
+    └── Hard/                              ← {plural(hard, 'solution')} ([README](./CODES/Hard/README.md))
 ```
 
 ---
+
+The MIT License covers my solution code only. Problem statements belong to LeetCode.
 
 Released under the [MIT License](./LICENSE).
 """

@@ -29,7 +29,7 @@
     <rect width="340" height="138" rx="12" fill="#2a1316" stroke="#f87171" stroke-width="1.5"/>
     <text x="20" y="34" class="c" font-size="12" fill="#fca5a5" font-weight="700">CODES/Hard/</text>
     <text x="20" y="76" class="t" font-size="40" font-weight="800" fill="#fee2e2">1</text>
-    <text x="74" y="72" class="t" font-size="15" fill="#fca5a5">solutions (1.3%)</text>
+    <text x="74" y="72" class="t" font-size="15" fill="#fca5a5">solution (1.3%)</text>
     <text x="20" y="106" class="c" font-size="10.5" fill="#fecaca">Advanced Search &amp; Optimization</text>
     <text x="20" y="122" class="c" font-size="10.5" fill="#fca5a5">Auto-updated on push</text>
   </g>

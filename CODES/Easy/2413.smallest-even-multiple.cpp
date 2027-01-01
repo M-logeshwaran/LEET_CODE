@@ -1,4 +1,4 @@
-// LeetCode 2491. Smallest Even Multiple
+// LeetCode 2413. Smallest Even Multiple
 // Difficulty: Easy
 // Tags: Math, Number Theory
 // Status: Accepted

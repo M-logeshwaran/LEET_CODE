@@ -1,4 +1,4 @@
-// LeetCode 1168. Duplicate Zeros
+// LeetCode 1089. Duplicate Zeros
 // Difficulty: Easy
 // Tags: Array, Two Pointers
 // Status: Accepted

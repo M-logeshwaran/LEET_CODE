@@ -1,4 +1,4 @@
-// LeetCode 1894. Merge Strings Alternately
+// LeetCode 1768. Merge Strings Alternately
 // Difficulty: Easy
 // Tags: Two Pointers, String
 // Status: Accepted

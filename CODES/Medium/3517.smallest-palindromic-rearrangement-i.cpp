@@ -1,4 +1,4 @@
-// LeetCode 3812. Smallest Palindromic Rearrangement I
+// LeetCode 3517. Smallest Palindromic Rearrangement I
 // Difficulty: Medium
 // Tags: String, Sorting, Counting Sort
 // Status: Accepted

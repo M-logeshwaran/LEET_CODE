@@ -1,4 +1,4 @@
-// LeetCode 898. Transpose Matrix
+// LeetCode 867. Transpose Matrix
 // Difficulty: Easy
 // Tags: Array, Matrix, Simulation
 // Status: Accepted

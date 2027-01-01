@@ -1,4 +1,4 @@
-// LeetCode 1128. Remove All Adjacent Duplicates In String
+// LeetCode 1047. Remove All Adjacent Duplicates In String
 // Difficulty: Easy
 // Tags: String, Stack
 // Status: Accepted

@@ -1,4 +1,4 @@
-// LeetCode 3337. Count Substrings Starting and Ending with Given Character
+// LeetCode 3084. Count Substrings Starting and Ending with Given Character
 // Difficulty: Medium
 // Tags: Math, String, Counting
 // Status: Accepted

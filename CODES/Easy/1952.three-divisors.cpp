@@ -1,4 +1,4 @@
-// LeetCode 2083. Three Divisors
+// LeetCode 1952. Three Divisors
 // Difficulty: Easy
 // Tags: Math, Enumeration, Number Theory
 // Status: Accepted

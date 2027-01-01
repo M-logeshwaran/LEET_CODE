@@ -1,4 +1,4 @@
-// LeetCode 1574. Maximum Product of Two Elements in an Array
+// LeetCode 1464. Maximum Product of Two Elements in an Array
 // Difficulty: Easy
 // Tags: Array, Sorting, Heap (Priority Queue)
 // Status: Accepted

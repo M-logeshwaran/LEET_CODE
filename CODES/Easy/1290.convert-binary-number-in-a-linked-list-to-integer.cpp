@@ -1,4 +1,4 @@
-// LeetCode 1411. Convert Binary Number in a Linked List to Integer
+// LeetCode 1290. Convert Binary Number in a Linked List to Integer
 // Difficulty: Easy
 // Tags: Linked List, Math
 // Status: Accepted

@@ -1,4 +1,4 @@
-// LeetCode 792. Binary Search
+// LeetCode 704. Binary Search
 // Difficulty: Easy
 // Tags: Array, Binary Search
 // Status: Accepted

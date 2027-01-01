@@ -21,9 +21,9 @@
 A structured archive of **75 accepted LeetCode solutions in C++**. Drop any new `.cpp` file into `CODES/Easy/`, `CODES/Medium/`, or `CODES/Hard/` and push to `main` — GitHub Actions automatically updates every README table, count, badge, and animated SVG chart!
 
 ## Which folder do I need?
-- I want **fundamentals & quick warmups** (`50` problems) → [open `CODES/Easy/`](./CODES/Easy/README.md)
-- I want **interview-level patterns** (`24` problems) → [open `CODES/Medium/`](./CODES/Medium/README.md)
-- I want **Hard challenges** (`1` problems) → [open `CODES/Hard/`](./CODES/Hard/README.md)
+- I want **fundamentals & quick warmups** (`50 problems`) → [open `CODES/Easy/`](./CODES/Easy/README.md)
+- I want **interview-level patterns** (`24 problems`) → [open `CODES/Medium/`](./CODES/Medium/README.md)
+- I want **Hard challenges** (`1 problem`) → [open `CODES/Hard/`](./CODES/Hard/README.md)
 - I want to **browse all difficulty folders together** → [open `CODES/`](./CODES/README.md)
 
 ---
@@ -94,9 +94,11 @@ LEET_CODE/
 └── CODES/                                 ← All 75 C++ solutions ([README](./CODES/README.md))
     ├── Easy/                              ← 50 solutions ([README](./CODES/Easy/README.md))
     ├── Medium/                            ← 24 solutions ([README](./CODES/Medium/README.md))
-    └── Hard/                              ← 1 solutions ([README](./CODES/Hard/README.md))
+    └── Hard/                              ← 1 solution ([README](./CODES/Hard/README.md))
 ```
 
 ---
+
+The MIT License covers my solution code only. Problem statements belong to LeetCode.
 
 Released under the [MIT License](./LICENSE).

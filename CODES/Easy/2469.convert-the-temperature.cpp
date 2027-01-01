@@ -1,4 +1,4 @@
-// LeetCode 2556. Convert the Temperature
+// LeetCode 2469. Convert the Temperature
 // Difficulty: Easy
 // Tags: Math
 // Status: Accepted
